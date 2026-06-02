@@ -1,0 +1,1 @@
+export const serverURL='https://cinehub-backend-rcvj.onrender.com'

@@ -1,0 +1,16 @@
+@import "tailwindcss";
+*{
+  font-family: "Oswald", sans-serif;
+  box-sizing: border-box;
+}
+body{
+  background-color: #1B1F3B;
+}
+h3{
+  font-size: 40px;
+  line-height: 44px;
+  text-align: center;
+  font-style: italic;
+  color: #D4AF37;
+  margin-bottom: 5%;
+}
